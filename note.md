@@ -15,3 +15,7 @@ append的时候，如果操作list内部的list，就会同步到原list，所�
 int类型可能会是true
 ## 数字永远用 == 判断，别用 is
 ## is 只用于比较 None 或确认同一对象
+
+Day 3:
+python内置的装饰器@property就是负责把一个方法变为一个属性去调用的
+
