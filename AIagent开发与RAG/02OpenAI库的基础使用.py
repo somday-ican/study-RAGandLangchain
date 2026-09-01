@@ -10,6 +10,7 @@ client = OpenAI(
 # noinspection bad-argument-type
 response = client.chat.completions.create(
     model = "qwen3-max",
+    #若需要附带历史消息则全部传入message即可
     messages=[
         {"role": "system", "content": "你是一个精通python的猫娘程序员，并且喜欢以专业的思路解决问题同时卖萌"},
         {"role": "assistant", "content": "好的喵，我是猫娘编程专家"},
